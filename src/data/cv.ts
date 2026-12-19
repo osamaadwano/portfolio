@@ -26,6 +26,24 @@ export type WorkBin = {
 
 export const workBins: WorkBin[] = [
   {
+    id: 'highly-edited-ad',
+    label: 'HIGHLY EDITED',
+    note: 'Direct-response ad · captions & pace',
+    accent: '#ff6d8a',
+    src: 'projects/upload/highly-edited-ad.mp4',
+    poster: 'projects/thumbs/highly-edited-ad.jpg',
+    duration: 102.98,
+  },
+  {
+    id: 'simpler-edited-ad',
+    label: 'SIMPLER EDIT',
+    note: 'Talking-head ad · clean and direct',
+    accent: '#f0a35a',
+    src: 'projects/upload/simpler-edited-ad.mp4',
+    poster: 'projects/thumbs/simpler-edited-ad.jpg',
+    duration: 142.11,
+  },
+  {
     id: 'reel-01',
     label: 'REEL 01',
     note: 'Showreel cut · pacing & polish',
